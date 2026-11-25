@@ -129,6 +129,12 @@ Automated CI/CD pipeline that scores a university RAG chatbot on every push, mak
 
 ---
 
+## 🧰 Claude Code Toolkit
+
+Skills I run Claude Code with: **Superpowers** (plan → TDD → review workflow) · **Impeccable** (frontend design critique) · **Diagram Design** (architecture diagrams) · **Graphify** (codebase knowledge graphs) · **Humanizer** (editing AI-sounding prose) · **Security Audit** (vulnerability review)
+
+---
+
 ## Tech Stack
 
 **Languages**
