@@ -2,231 +2,168 @@
 
 # Phaneendra Gavara
 
-**AI/ML Engineer · Data Scientist · I build AI systems that actually reach production**
+**AI/ML Engineer · Data Scientist · Visiting Researcher**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-phaneendragavara.dev-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white)](https://phaneendragavara.dev)
-[![Digital Lab](https://img.shields.io/badge/Digital%20Lab-Explore-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://phaneendragavara.dev/?version=digital-lab)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/phaneendra-gavara)
-[![Email](https://img.shields.io/badge/Email-Reach%20out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://phaneendragavara.dev/contact)
-[![Open to Work](https://img.shields.io/badge/Open%20to-AI%2FML%20Roles-34d399?style=for-the-badge)](https://phaneendragavara.dev/contact)
+[Portfolio][portfolio] · [Résumé][resume] · [LinkedIn][linkedin] · [Contact][contact]
+
+[Featured projects](#featured-projects) · [Skills in practice](#skills-in-practice) · [Research and education](#research-and-education)
 
 </div>
 
----
+I build real-time ML systems, tools that help people use AI more effectively, and evaluation pipelines that catch regressions. I’m based in Tempe, Arizona and open to AI/LLM Engineer, ML Engineer, and Data Scientist roles.
 
-## Currently
+## Featured projects
 
-🔬 &nbsp;**Visiting Researcher** · ASU School of Computing and Augmented Intelligence *(Aug 2026 – Present)*
-&nbsp;&nbsp;&nbsp;&nbsp;Exploring Blockchain × AI and Blockchain × Quantum with Prof. Swathi Punathumkandi. I authored [The Quantum-Blockchain Connection](https://claude.ai/artifact/TuuJifpnnqbJ6s5gmKqzGz), a guide to the foundations behind four exploratory candidates from our group research.
+### VisionGuard · Real-time video activity monitoring
 
-🎓 &nbsp;**M.S. Data Science**, Arizona State University · GPA 3.90/4.0 *(graduated May 2026)*
+VisionGuard tracks people in live or recorded video and explains which signals triggered each alert. The full pipeline achieved **90.6% accuracy across 10 activities** in leave-one-clip-out evaluation and ran at **128 ms p95 per frame** on a laptop CPU.
 
-🚀 &nbsp;Recent builds: **[AgentForge Sentinel](https://phaneendragavara.dev/projects/agentforge-sentinel)** and **[Honest Learn](https://phaneendragavara.dev/projects/honest-learn)**
+[Try it on your camera][visionguard-try] · [Case study][visionguard-case] · [Source code][visionguard-repo]
 
-💼 &nbsp;Open to **AI/LLM Engineer**, **ML Engineer** and **Data Scientist** roles · authorised to work in the US without sponsorship
+### Token Guru · AI prompt costs and context
 
-```python
-class Phaneendra:
-    role       = ["AI/LLM Engineer", "ML Engineer", "Data Scientist"]
-    focus      = ["Agentic AI", "RAG Systems", "LLM Evaluation", "MLOps"]
-    recent     = ["AgentForge Sentinel", "Honest Learn"]
-    philosophy = "A model in a notebook is a hypothesis. Shipped, it's a product."
-```
+Token Guru estimates what an AI prompt will cost, recommends a model for the task, and shows how much of the context window is in use. Its installable web app and companion Chrome extension share a TypeScript core that runs in the browser. Rule-based shortening reduced token counts by **16–38%** on sample prompts. The web app is live, and the extension was submitted to the Chrome Web Store.
 
----
+[Try the web app][token-guru-demo] · [Case study][token-guru-case]
 
-## Featured Projects
+### AgentForge Sentinel · Financial investigation workbench
 
-### 🔎 AgentForge Sentinel · Financial Investigation Workbench
+The document reviewer runs in the browser and points each discrepancy back to its page, spreadsheet cell, or document block. A separate workbench uses synthetic transactions and requires human approval before a simulated action.
 
-Review supported financial PDFs, spreadsheets, and Word documents locally in the browser. Each finding points to the exact page, cell, or document block behind it.
+[Live demo][sentinel-demo] · [Case study][sentinel-case]
 
-- **Document review** · exact amount checks across supported invoices, orders, deliveries, and payments
-- **Investigation workflow** · synthetic transactions, recorded evidence, and human approval before simulated actions
-- **Validation** · 24 labeled synthetic document files and browser tests for supported scenarios
+### AgentForge · Platform for running and evaluating AI agents
 
-**Tech:** Python · FastAPI · PostgreSQL · React · TypeScript · scikit-learn
+AgentForge gives agents tools, policy checks, and spend limits. I tested the platform on AWS EKS with Terraform and Helm, traced agent execution in Grafana, and tore down the cloud environment afterward.
 
-🔗 [Live Demo](https://agentforge-sentinel.vercel.app/) · [Case Study](https://phaneendragavara.dev/projects/agentforge-sentinel)
+[Case study][agentforge-case] · [Source code][agentforge-repo]
 
----
-
-### 🦉 Honest Learn · Hint-First Learning App
-
-One codebase for web, Android, and iOS. A three-step hint ladder helps learners work toward an answer while parents control sensitive settings.
-
-- **Learning design** · 218 draft lessons across five age groups; expert review is pending
-- **Quiz rules** · the server tracks hint progress and reveals answers only after they are earned
-- **Standalone mode** · learning rules and SQLite data can run directly on the phone
-
-**Tech:** TypeScript · Expo · React Native · Hono · SQLite · PostgreSQL
-
-🔗 [GitHub](https://github.com/PHANI465/honest-learn) · [Case Study](https://phaneendragavara.dev/projects/honest-learn)
-
----
-
-### 🤖 AgentForge · Agent-Native Platform
-> *"Vercel for AI agents."* Define an agent, give it tools, safety rules and a budget, push it live, and watch it run with guardrails already in place.
-
-Most AI tooling logs a single model call. AgentForge is built for **agents** · multi-step reasoning, real tool calls, decisions that need a leash.
-
-- **Agent runtime** · think → act → observe loop with tool orchestration
-- **Safety enforcement** · PII + policy checks at two checkpoints (block / warn / log) and an LLM scope-guard that confines an agent to its topic
-- **Budget caps** · hard per-agent daily spend limits enforced *before* a run starts
-- **Evaluation** · LLM-as-judge scoring with version-to-version comparison (pass rate, latency, cost)
-- **Observability** · OpenTelemetry traces in Grafana, per-step tokens and cost
-- **BYOK, multi-provider** · bring your own encrypted key for 100+ providers via LiteLLM
-- **Taken fully to production on AWS/EKS** · Terraform IaC, Helm, gated GitHub Actions pipeline, HTTPS + WAF · then a clean teardown to **$0**, proving the whole lifecycle rather than just the demo
-
-`Solo build · ~4 weeks · ~16,800 LOC · 160+ tests · 5 microservices + Go CLI + Python SDK`
-
-**Tech:** Python · FastAPI · Go · React · TypeScript · LiteLLM · PostgreSQL · Redis · OpenTelemetry · Grafana · Docker · Terraform · Helm · AWS (EKS, RDS, ElastiCache, ALB, WAF)
-
-🔗 [GitHub](https://github.com/PHANI465/AGENTFORGE)
-
----
-
-### 📊 InsightHub · AI-Powered Business Analytics Platform
-Full-stack Azure analytics platform ingesting 230,000+ rows through a star-schema ETL pipeline, serving insights via FastAPI, a React dashboard and a GPT-4o RAG search engine. Deployed and live.
-
-- Python ETL: 7 CSVs → star schema (6 dims, 3 facts) in Azure SQL, 230,000+ rows
-- Columnstore index cut FactSales aggregation from **~8s to under 1s** on 119,652 rows
-- Hybrid RAG: BM25 + ada-002 embeddings + Azure AI Search semantic re-ranking
-- FastAPI with JWT auth + RBAC (Admin / Analyst / Viewer), 14 endpoints
-- Bicep IaC for all 13 Azure resources with Key Vault references · zero plaintext credentials
-
-**Tech:** Python · FastAPI · Azure SQL · Azure OpenAI · Azure AI Search · React 18 · TypeScript · Bicep IaC
-
-🔗 [GitHub](https://github.com/PHANI465/insighthub) · [Live Demo](https://insighthub-five.vercel.app)
-
----
-
-### 🧪 ASU LLM Evaluation Pipeline
-Automated CI/CD pipeline that scores a university RAG chatbot on every push, making LLM quality enforceable like unit tests.
-
-- **6 quality gates block deployment** · faithfulness ≥ 0.80, hallucination ≤ 10%, relevancy ≥ 0.75
-- GPT-4o-mini as judge: **25× cheaper** (~$0.87/run vs ~$21.75) with no measured quality drop
-- Live React dashboard with trend charts across 50 runs and a per-question breakdown
-
-`Latest run: 6/6 gates PASS · Faithfulness 1.00 · Hallucination 0% · $0.087`
-
-**Tech:** Python · LangChain · RAGAS · GPT-4o · Pinecone · GitHub Actions · React
-
-🔗 [GitHub](https://github.com/PHANI465/asu-llm-eval)
-
----
-
-### More Work
-
-| Project | What it does | Tech |
-|---|---|---|
-| 🏭 **[Industrial AI Copilot](https://github.com/PHANI465/Tracker-Hacker)** | Sub-second anomaly detection across 4 live sensor streams, with a full incident pipeline: audio alert → work order → technician email | Next.js · TypeScript · Python · Resend |
-| 🗺️ **[TravelIQ](https://github.com/PHANI465/TravelIQ)** | Feasibility-checked travel itinerary in under 90s: OR-Tools VRPTW routing, SARIMAX crowd forecasting, DistilBERT review sentiment | Python · OR-Tools · SARIMAX · DistilBERT · GPT-4o |
-| 🫘 **[Republic of Bean](https://github.com/PHANI465/Republic-of-Bean)** | Multi-agent conversational system on LangGraph, with an MCP layer exposing PostgreSQL-backed APIs to the LLM as callable tools | LangGraph · Claude API · FastAPI · PostgreSQL · MCP |
-| 👁️ **[Crowd Anomaly Detection](https://github.com/PHANI465/CrowdAnomalyDetection)** | CNN that learns normal crowd behaviour from video and flags anomalies with frame-level heatmaps | PyTorch · OpenCV · CNNs |
-| ☎️ **AI Voice Turing Test** 🥉 | Distinguishes human from AI-generated calls via MFCC features + transcript sentiment. **3rd place, ASU Social Bias Hackathon** | Transformers · Librosa · HuggingFace |
-| 🌐 **[This Portfolio](https://phaneendragavara.dev)** | Glassmorphism and [Digital Lab](https://phaneendragavara.dev/?version=digital-lab), with interactive 3D exhibits, an AI assistant, and a terminal | Next.js 14 · TypeScript · Tailwind · Pinecone |
-
----
-
-## 🧰 Claude Code Toolkit
-
-Skills I run Claude Code with: **Superpowers** (plan → TDD → review workflow) · **Impeccable** (frontend design critique) · **Diagram Design** (architecture diagrams) · **Graphify** (codebase knowledge graphs) · **Humanizer** (editing AI-sounding prose) · **Security Audit** (vulnerability review)
-
----
-
-## Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**AI / ML**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![RAGAS](https://img.shields.io/badge/RAGAS-8b5cf6?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-D97757?style=flat-square)
-
-**Backend & Data**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-5AD6E6?style=flat-square&logo=pinecone&logoColor=black)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-23262F?style=flat-square&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
----
-
-## Certifications
-
-<p align="center">
-<a href="https://www.credly.com/badges/f8d45105-4913-4ebb-9353-36635ff76f65/public_url"><img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect - Associate"></a>
-<a href="https://www.credly.com/badges/c4f2a25d-6ba4-4349-a5e2-de8bf03459f3"><img src="https://img.shields.io/badge/AWS-AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified AI Practitioner"></a>
-<img src="https://img.shields.io/badge/Anthropic-4%20Certificates-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic certificates">
-</p>
-
-- **AWS Certified Solutions Architect – Associate** · [Verify](https://www.credly.com/badges/f8d45105-4913-4ebb-9353-36635ff76f65/public_url)
-- **AWS Certified AI Practitioner** · [Verify](https://www.credly.com/badges/c4f2a25d-6ba4-4349-a5e2-de8bf03459f3)
-- AI Fluency Framework & Foundations · Anthropic
-- Introduction to Claude Cowork · Claude Code 101 · Claude 101 · Anthropic
-
----
-
-## GitHub
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PHANI465&theme=github_dark" alt="GitHub contribution summary for PHANI465" width="100%">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PHANI465&theme=github_dark" alt="Top languages by repository" height="170">
-<img src="https://streak-stats.demolab.com/?user=PHANI465&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" height="170">
-
-</div>
-
----
-
-## What I'm Into
-
-`LLM evaluation & quality gates for AI` · `Agentic systems and autonomous workflows` · `Bayesian statistics & probabilistic modelling` · `MLOps and production ML infrastructure` · `Human-centred, explainable AI`
-
----
-
-<div align="center">
-
-**[Portfolio](https://phaneendragavara.dev)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/phaneendra-gavara)** &nbsp;·&nbsp; **[GitHub](https://github.com/PHANI465)**
-
-*Building AI that is useful, explainable and human-centred.*
-
-</div>
+### ASU LLM Evaluation Pipeline
+
+A push-triggered workflow evaluates a university RAG chatbot with RAGAS. Six quality gates cover answer quality, latency, and cost, with results recorded in a dashboard.
+
+[Evaluation workflow][eval-workflow] · [Case study][eval-case] · [Source code][eval-repo]
+
+## Skills in practice
+
+Click a skill to see the source file or the relevant architecture walkthrough.
+
+### AI and machine learning
+
+| Skill | How I used it |
+| --- | --- |
+| [PyTorch][visionguard-training] · [MediaPipe][visionguard-flow] · [OpenVINO][visionguard-flow] | **VisionGuard** uses a trained hand-gesture classifier and combines landmark tracking with quantized object detection in the CPU pipeline. |
+| [Prompt engineering][token-guru-flow] · [Model selection][token-guru-flow] | **Token Guru** classifies prompts by task, suggests a model and a cheaper starting point, and shortens prompts while preserving requirements such as numbers and negations. |
+| [LangChain][eval-rag] · [Pinecone][eval-rag] · [RAGAS][eval-evaluator] | **ASU LLM Evaluation** retrieves university content, scores answers for groundedness and relevance, and records the results. |
+| [LangGraph][bean-flow] · [Claude API][bean-flow] · [MCP][bean-flow] | **Republic of Bean** routes orders and inventory questions through agents that call structured tools backed by PostgreSQL. |
+| [OpenAI API][portfolio-assistant] | **Sparky** uses the OpenAI API to stream answers with context from the portfolio’s project catalog and available retrieval results. |
+| [scikit-learn][heart-flow] · [Pandas][heart-flow] | **Heart Disease Detection** prepares the Cleveland dataset and compares logistic regression, random forest, and K-nearest neighbors. |
+| [Hugging Face][voice-evidence] | **AI Voice Turing Test** uses transcript sentiment alongside audio features to help distinguish human and AI-generated calls. |
+
+### Backend, data, and cloud
+
+| Skill | How I used it |
+| --- | --- |
+| [Python][visionguard-rules] · [FastAPI][visionguard-events] · [PostgreSQL][visionguard-db] | **VisionGuard** evaluates alert rules in Python, exposes events through FastAPI, and defines session and event storage in PostgreSQL. |
+| [SQL][insighthub-schema] · [Azure][insighthub-azure] · [Bicep][insighthub-azure] | **InsightHub** models 230,000+ rows with a star schema and defines Azure infrastructure in Bicep. |
+| [Redis][agentforge-flow] · [OpenTelemetry][agentforge-tracing] · [Grafana][agentforge-grafana] | **AgentForge** uses Redis in its runtime and records agent execution traces and metrics for inspection. |
+| [Go][agentforge-go] | **AgentForge** includes a Go command-line client for working with agents and evaluations. |
+| [AWS][agentforge-infra] · [Kubernetes][agentforge-infra] · [Terraform][agentforge-infra] | **AgentForge** provisions its AWS infrastructure and EKS cluster through Terraform modules. |
+| [Docker][visionguard-docker] · [GitHub Actions][eval-workflow] | **VisionGuard** packages its backend in a container. **ASU LLM Evaluation** runs an evaluation workflow on GitHub pushes. |
+| [NumPy][shade-flow] · [OpenCV][shade-flow] | **Shaded Route Planning** estimates changing street-level shade and ranks walking routes by coverage. |
+
+### Frontend and product
+
+| Skill | How I used it |
+| --- | --- |
+| [TypeScript][token-guru-flow] · [React][token-guru-flow] · [Vite][token-guru-case] · [Chrome extensions][token-guru-flow] · [Progressive Web Apps][token-guru-flow] | **Token Guru** shares a browser-based analysis core between an installable web app and overlays for ChatGPT, Claude, and Gemini. |
+| [React Native][honest-app] · [Expo][honest-app] · [Hono][honest-flow] · [SQLite][honest-storage] | **Honest Learn** shares one learning app across web and mobile and uses SQLite for its standalone mode. |
+| [Next.js][portfolio-assistant] · [Vercel][portfolio] | **This portfolio** pairs a Next.js site with an interactive Work archive, a Digital Lab, and a streaming assistant. |
+| [JavaScript][insighthub-tailwind] · [Tailwind CSS][insighthub-tailwind] | **InsightHub** configures the dashboard’s Tailwind theme and content paths in JavaScript. |
+
+## More projects
+
+| Project | What I built |
+| --- | --- |
+| [InsightHub][insighthub-case] | An Azure analytics dashboard that combines SQL-backed business metrics with hybrid retrieval. [Live demo][insighthub-demo] |
+| [Honest Learn][honest-case] | A hint-first learning app for web and mobile. Learners work through three levels of hints, and parents manage sensitive settings. [Source code][honest-repo] |
+| [Industrial AI Copilot][industrial-case] | A monitoring dashboard that turns abnormal readings from four sensors into alerts and maintenance work orders. [Source code][industrial-repo] |
+| [TravelIQ][travel-case] | An itinerary planner that uses route optimization, crowd forecasting, and a feasibility check. [Source code][travel-repo] |
+| [Republic of Bean][bean-case] | An ordering assistant with inventory, order, and FAQ tools. [Source code][bean-repo] |
+| [Crowd Anomaly Detection][crowd-case] | A computer-vision project that flags unusual crowd movement and shows the flagged regions in heatmaps. [Source code][crowd-repo] |
+| [AI Voice Turing Test][voice-case] | A classifier for human and AI-generated calls that placed third at the ASU Social Bias Hackathon. |
+| [This portfolio][portfolio] | A project archive with interactive architecture walkthroughs, an AI assistant, and a separate [Digital Lab][lab]. [Architecture walkthrough][portfolio-assistant] |
+
+## Research and education
+
+- **Visiting Researcher, Arizona State University** · I work with Prof. Swathi Punathumkandi at the School of Computing and Augmented Intelligence on Blockchain × AI and Blockchain × Quantum Computing. I authored [The Quantum-Blockchain Connection][research-guide] to explain the foundations behind four directions our group is exploring.
+- **M.S. Data Science, Analytics and Engineering, Arizona State University** · May 2026 · GPA 3.90/4.0.
+- **AWS Certified Solutions Architect – Associate** · [Verify credential][aws-solutions]
+- **AWS Certified AI Practitioner** · [Verify credential][aws-ai]
+- **Anthropic coursework** · AI Fluency Framework & Foundations, Introduction to Claude Cowork, Claude Code 101, and Claude 101.
+
+<details>
+<summary>Claude Code toolkit</summary>
+
+I use Superpowers for planning, test-driven development, and review, Impeccable for frontend critique, Diagram Design for architecture diagrams, Graphify for codebase maps, Humanizer for editing, and Security Audit for defensive code review.
+
+</details>
+
+[portfolio]: https://phaneendragavara.dev/
+[resume]: https://phaneendragavara.dev/resume
+[linkedin]: https://linkedin.com/in/phaneendra-gavara
+[contact]: https://phaneendragavara.dev/contact
+[lab]: https://phaneendragavara.dev/?version=digital-lab
+[portfolio-assistant]: https://phaneendragavara.dev/projects/ai-portfolio#architecture
+[visionguard-try]: https://visionguard-five-xi.vercel.app/try
+[visionguard-case]: https://phaneendragavara.dev/projects/visionguard
+[visionguard-flow]: https://phaneendragavara.dev/projects/visionguard#architecture
+[visionguard-repo]: https://github.com/PHANI465/visionguard
+[visionguard-training]: https://github.com/PHANI465/visionguard/blob/main/scripts/train_gestures.py
+[visionguard-rules]: https://github.com/PHANI465/visionguard/blob/main/backend/anomaly/rules.py
+[visionguard-events]: https://github.com/PHANI465/visionguard/blob/main/backend/api/routers/events.py
+[visionguard-db]: https://github.com/PHANI465/visionguard/blob/main/backend/db/migrations/versions/0001_initial_schema.py
+[visionguard-docker]: https://github.com/PHANI465/visionguard/blob/main/Dockerfile.backend
+[token-guru-demo]: https://token-guru.vercel.app/
+[token-guru-case]: https://phaneendragavara.dev/projects/token-guru
+[token-guru-flow]: https://phaneendragavara.dev/projects/token-guru#architecture
+[sentinel-demo]: https://agentforge-sentinel.vercel.app/
+[sentinel-case]: https://phaneendragavara.dev/projects/agentforge-sentinel
+[agentforge-case]: https://phaneendragavara.dev/projects/agentforge
+[agentforge-flow]: https://phaneendragavara.dev/projects/agentforge#architecture
+[agentforge-repo]: https://github.com/PHANI465/AGENTFORGE
+[agentforge-infra]: https://github.com/PHANI465/AGENTFORGE/blob/main/infra/terraform/main.tf
+[agentforge-tracing]: https://github.com/PHANI465/AGENTFORGE/blob/main/services/agent-runtime/tracing.py
+[agentforge-grafana]: https://github.com/PHANI465/AGENTFORGE/blob/main/infra/docker/grafana/dashboards/agentforge.json
+[agentforge-go]: https://github.com/PHANI465/AGENTFORGE/blob/main/packages/cli-go/cmd/agents.go
+[eval-case]: https://phaneendragavara.dev/projects/asu-llm-eval
+[eval-repo]: https://github.com/PHANI465/asu-llm-eval
+[eval-workflow]: https://github.com/PHANI465/asu-llm-eval/blob/main/.github/workflows/eval.yml
+[eval-rag]: https://github.com/PHANI465/asu-llm-eval/blob/main/src/rag_pipeline.py
+[eval-evaluator]: https://github.com/PHANI465/asu-llm-eval/blob/main/src/evaluator.py
+[insighthub-case]: https://phaneendragavara.dev/projects/insighthub
+[insighthub-demo]: https://insighthub-five.vercel.app/
+[insighthub-schema]: https://github.com/PHANI465/insighthub/tree/main/database/schema
+[insighthub-azure]: https://github.com/PHANI465/insighthub/blob/main/infra/main.bicep
+[insighthub-tailwind]: https://github.com/PHANI465/insighthub/blob/main/frontend/tailwind.config.js
+[honest-case]: https://phaneendragavara.dev/projects/honest-learn
+[honest-flow]: https://phaneendragavara.dev/projects/honest-learn#architecture
+[honest-app]: https://github.com/PHANI465/honest-learn/blob/main/app/package.json
+[honest-storage]: https://github.com/PHANI465/honest-learn/blob/main/app/src/local/sqlite-adapter.ts
+[honest-repo]: https://github.com/PHANI465/honest-learn
+[industrial-case]: https://phaneendragavara.dev/projects/industrial-ai-copilot
+[industrial-repo]: https://github.com/PHANI465/Tracker-Hacker
+[travel-case]: https://phaneendragavara.dev/projects/traveliq
+[travel-repo]: https://github.com/PHANI465/TravelIQ
+[bean-case]: https://phaneendragavara.dev/projects/republic-of-bean
+[bean-flow]: https://phaneendragavara.dev/projects/republic-of-bean#architecture
+[bean-repo]: https://github.com/PHANI465/Republic-of-Bean
+[crowd-case]: https://phaneendragavara.dev/projects/anomaly-detection
+[crowd-repo]: https://github.com/PHANI465/CrowdAnomalyDetection
+[voice-case]: https://phaneendragavara.dev/projects/ai-voice-turing
+[voice-evidence]: https://phaneendragavara.dev/projects/ai-voice-turing#decisions
+[heart-flow]: https://phaneendragavara.dev/projects/heart-disease-detection#architecture
+[shade-flow]: https://phaneendragavara.dev/projects/shaded-route-planning#architecture
+[research-guide]: https://claude.ai/artifact/TuuJifpnnqbJ6s5gmKqzGz
+[aws-solutions]: https://www.credly.com/badges/f8d45105-4913-4ebb-9353-36635ff76f65/public_url
+[aws-ai]: https://www.credly.com/badges/c4f2a25d-6ba4-4349-a5e2-de8bf03459f3
